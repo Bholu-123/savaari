@@ -1,0 +1,1 @@
+Upgrade to React 19 and Next 15; modernize hooks and effects

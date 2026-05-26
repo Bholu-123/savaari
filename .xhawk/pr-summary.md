@@ -1,0 +1,5 @@
+- Bumped core deps: react/react-dom to ^19.0.0 and next to ^15.0.0; aligned eslint-config-next to ^15
+- Updated pages/index.js to import hooks directly and fixed scroll event cleanup with removeEventListener
+- Removed unused imports (Image, Link, @mui/system style) from Home page
+- Updated components/Navbar.js to remove default React import and import useState directly
+- Verified _app.js remains compatible with new JSX transform
