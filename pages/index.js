@@ -1,7 +1,5 @@
 import Head from 'next/head';
-import React, { useState } from 'react';
-import Image from 'next/image'
-import Link from 'next/link';
+import { useState, useEffect } from 'react';
 import styles from '../styles/Home.module.css'
 import Navbar from "../components/Navbar";
 import Banner from '../components/Banner';
@@ -9,7 +7,6 @@ import Services from '../components/Services';
 import Testimonials from '../components/Testimonials';
 import VehiclesModels from '../components/VehiclesModels';
 import Footer from '../components/Footer';
-import { style } from '@mui/system';
 import VehicalsCard from '../components/VehicalsCard';
 import LatestVideo from '../components/LatestVideo';
 import Service from '../components/Service';
@@ -37,11 +34,11 @@ export default function Home() {
     }
   };
 
-  React.useEffect(() => {
-    const event = window.addEventListener("scroll", toggleVisible);
+  useEffect(() => {
+    window.addEventListener('scroll', toggleVisible);
 
-    return () => event;
-  },[]);
+    return () => window.removeEventListener('scroll', toggleVisible);
+  }, []);
   return (
     <div className={styles.container}>
       <Head>
