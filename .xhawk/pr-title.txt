@@ -1,0 +1,1 @@
+Upgrade to React 19, Next.js 15, and MUI 6 with styled-components engine

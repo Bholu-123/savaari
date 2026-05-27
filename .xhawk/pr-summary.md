@@ -1,0 +1,5 @@
+- Bump core deps: react/react-dom to ^19, next to ^15, MUI to ^6; keep pages router
+- Preserve MUI styled-components engine and add webpack alias to resolve '@mui/styled-engine' to '@mui/styled-engine-sc'
+- Enable SWC styled-components transform via next.config.js compiler.styledComponents
+- Upgrade styled-components to ^6 and refresh related UI libs (icons, react-datepicker, react-slick)
+- Update ESLint and eslint-config-next to versions compatible with Next 15
