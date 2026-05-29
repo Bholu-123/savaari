@@ -1,4 +1,3 @@
-import styleFunctionSx from "@mui/system/styleFunctionSx";
 import React from "react";
 import styles from "../styles/VehicalCard.module.css";
 
