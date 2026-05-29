@@ -1,4 +1,3 @@
-import { style } from "@mui/system";
 import Link from "next/link";
 import React from "react";
 import styles from "../styles/Contact.module.css";
@@ -27,7 +26,7 @@ const Contact = () => {
             </div>
           </div>
         </div>
-        <div className={style.col2}>
+        <div className={styles.col2}>
           <div className={styles.aboutText}>
             <div>
               <h5>

@@ -9,7 +9,6 @@ import Services from '../components/Services';
 import Testimonials from '../components/Testimonials';
 import VehiclesModels from '../components/VehiclesModels';
 import Footer from '../components/Footer';
-import { style } from '@mui/system';
 import VehicalsCard from '../components/VehicalsCard';
 import LatestVideo from '../components/LatestVideo';
 import Service from '../components/Service';
